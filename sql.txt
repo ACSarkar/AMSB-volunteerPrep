@@ -1,4 +1,3 @@
-#name it "prepwork"
 CREATE TABLE books (
     title VARCHAR(500) NOT NULL,
     author VARCHAR(500) NOT NULL,
