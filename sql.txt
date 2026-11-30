@@ -1,0 +1,9 @@
+#name it "prepwork"
+CREATE TABLE books (
+    title VARCHAR(500) NOT NULL,
+    author VARCHAR(500) NOT NULL,
+    year INT NOT NULL,
+    genre VARCHAR(500) NOT NULL,
+    PRIMARY KEY (title),
+    UNIQUE title (title)
+);
